@@ -1,0 +1,7 @@
+# CiteCheck runs on the Python 3.12+ standard library: no third-party
+# packages are required for the app, the tests, or the eval gate.
+#
+# The optional HTTP adapters (OpenAI-compatible model, live search) use
+# urllib from the standard library, so they add no dependency either.
+# Pinned versions are listed only if a dependency is ever introduced:
+# (none)
